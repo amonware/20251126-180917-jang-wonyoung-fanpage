@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>팬보드 - 장원영 팬페이지</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="nav-container">
+                <h1 class="logo"><a href="/">장원영 팬페이지</a></h1>
+                <ul class="nav-menu">
+                    <li><a href="/#home">홈</a></li>
+                    <li><a href="/#profile">프로필</a></li>
+                    <li><a href="/#gallery">갤러리</a></li>
+                    <li><a href="/board" class="active">팬보드</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main class="board-main">
+        <div class="container">
+            <h1>팬보드</h1>
+            
+            <div class="write-section">
+                <h2>글쓰기</h2>
+                <form id="postForm">
+                    <input type="text" id="title" placeholder="제목을 입력하세요" required>
+                    <input type="text" id="author" placeholder="작성자" required>
+                    <textarea id="content" placeholder="내용을 입력하세요" required></textarea>
+                    <button type="submit">등록</button>
+                </form>
+            </div>
+
+            <div class="posts-section">
+                <h2>게시글 목록</h2>
+                <div id="postsList" class="posts-list">
+                    <!-- 게시글이 여기에 동적으로 로드됩니다 -->
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 장원영 팬페이지. 모든 권리 보유.</p>
+        </div>
+    </footer>
+
+    <script src="js/board.js"></script>
+</body>
+</html>
